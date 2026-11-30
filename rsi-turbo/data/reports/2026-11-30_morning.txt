@@ -1,0 +1,13 @@
+RSI<30 turbo scan — 2026-11-30 20:13 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY +0.3% vs 200-day, VIX 22.2 (caution; the next session's signals use 5x)
+Open positions in your journal: 2 of 30
+Paper trading, every v2 signal: 27/40 settled · win 59% (≥50) · avg stock +1.31% (≥0.3) · knocked out 19% (≤15) · avg turbo +14.2%
+Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
+
+No buy signals.
+
+No signal, below the 200-day (1): SNDK
+
+Watch — above the 200-day, RSI under 35: WST 33.2, VEEV 34.7, VLO 34.8
+
+Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
