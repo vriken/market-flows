@@ -1,0 +1,13 @@
+RSI<30 turbo scan — 2026-12-02 03:30 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY +0.2% vs 200-day, VIX 19.3 (bull; the next session's signals use 20x)
+Open positions in your journal: 2 of 30
+Paper trading, every v2 signal: 28/40 settled · win 61% (≥50) · avg stock +1.52% (≥0.3) · knocked out 18% (≤15) · avg turbo +15.0%
+Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
+
+No buy signals.
+
+No signal, below the 200-day (1): INTU
+
+Watch — above the 200-day, RSI under 35: VEEV 31.0
+
+Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
