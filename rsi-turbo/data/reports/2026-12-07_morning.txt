@@ -1,0 +1,17 @@
+RSI<30 turbo scan — 2026-12-07 20:35 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY -1.8% vs 200-day, VIX 23.6 (caution; the next session's signals use 5x)
+Open positions in your journal: 2 of 30
+Paper trading, every v2 signal: 28/40 settled · win 61% (≥50) · avg stock +1.52% (≥0.3) · knocked out 18% (≤15) · avg turbo +15.0%
+Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
+
+BUY today — RSI(14) crossed below 30 at the last close, above the 200-day:
+  MSFT       price 450.00  RSI 27.2  market bull · day -3.7%, closed in the bottom third of its range
+             20x → financing ≈ 427.50, est. knock-out risk over 5 days 25%
+             highest financing at 20% risk (typical for 20x) 423.97 · at 10% risk 411.82
+             sell at the first close with RSI 40+, at the latest 2026-12-11 · stake 1–1.5% of the portfolio
+
+No signal, below the 200-day (2): COIN, CRM
+
+Watch — above the 200-day, RSI under 35: SCA-B.ST 34.8
+
+Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
