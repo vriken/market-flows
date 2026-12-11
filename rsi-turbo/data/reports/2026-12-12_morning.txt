@@ -1,0 +1,13 @@
+RSI<30 turbo scan — 2026-12-12 00:31 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY -3.8% vs 200-day, VIX 23.2 (caution; the next session's signals use 5x)
+Open positions in your journal: 2 of 30
+Paper trading, every v2 signal: 29/40 settled · win 62% (≥50) · avg stock +1.68% (≥0.3) · knocked out 17% (≤15) · avg turbo +18.5%
+Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
+
+No buy signals.
+
+No signal, below the 200-day (12): AEE, C, DOW, EVRG, FE, HAL, HIG, HRL, NI, OXY, PPL, WFC
+
+Watch — above the 200-day, RSI under 35: MET 25.1, AFL 30.1, CVX 30.3, EG 31.6, ACGL 31.8, WDAY 33.8, COP 33.9, CINF 34.0, MPC 34.1
+
+Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
