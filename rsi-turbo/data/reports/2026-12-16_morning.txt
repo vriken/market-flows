@@ -1,17 +1,17 @@
-RSI<30 turbo scan — 2026-12-16 03:20 — Morning — yesterday's closes — 535 stocks checked
-Market: SPY -4.9% vs 200-day, VIX 25.4 (caution; the next session's signals use 5x)
+RSI<30 turbo scan — 2026-12-16 18:15 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY -5.6% vs 200-day, VIX 24.5 (caution; the next session's signals use 5x)
 Open positions in your journal: 2 of 30
 Paper trading, every v2 signal: 29/40 settled · win 62% (≥50) · avg stock +1.68% (≥0.3) · knocked out 17% (≤15) · avg turbo +18.5%
 Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
 
 BUY today — RSI(14) crossed below 30 at the last close, above the 200-day:
-  CVX        price 196.88  RSI 29.0  market caution · day -0.8%, closed in the bottom third of its range
-             5x → financing ≈ 157.50, est. knock-out risk over 5 days <1%
-             highest financing at 20% risk (typical for 20x) 185.06 · at 10% risk 179.54
-             sell at the first close with RSI 40+, at the latest 2026-12-21 · stake 1–1.5% of the portfolio
+  ACGL       price 98.82  RSI 29.4  market caution · day -1.5%, closed in the bottom third of its range
+             5x → financing ≈ 79.06, est. knock-out risk over 5 days <1%
+             highest financing at 20% risk (typical for 20x) 94.86 · at 10% risk 93.00
+             sell at the first close with RSI 40+, at the latest 2026-12-22 · stake 1–1.5% of the portfolio
 
-No signal, below the 200-day (12): MSFT, JPM, BA, XOM, AFL, AIG, APA, CI, GL, L, SLB, TROW
+No signal, below the 200-day (21): NVDA, FICO, ADBE, AEE, AXP, AMP, BMY, COP, FANG, EOG, EXC, FISV, JKHY, MS, NI, NTRS, NVR, OTIS, RJF, SNA
 
-Watch — above the 200-day, RSI under 35: COP 30.3, EG 31.7, ACGL 32.7, MPC 33.0, WDAY 33.2, TRV 33.5, CINF 33.9, BLK 34.0, MDLZ 34.2, PSX 34.8, ZBRA 34.9
+Watch — above the 200-day, RSI under 35: MPC 30.2, CINF 30.5, GILD 30.8, EG 30.9, PFE 31.2, SWK 31.8, WDAY 31.8, PSX 32.0, TRV 32.3, CB 32.7, PAYX 32.9, AAPL 33.1, MAS 33.2, AVY 33.5, ZBRA 33.8
 
 Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
