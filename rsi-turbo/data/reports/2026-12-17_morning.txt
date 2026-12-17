@@ -1,0 +1,21 @@
+RSI<30 turbo scan — 2026-12-17 14:06 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY -5.1% vs 200-day, VIX 21.9 (caution; the next session's signals use 5x)
+Open positions in your journal: 2 of 30
+Paper trading, every v2 signal: 29/40 settled · win 62% (≥50) · avg stock +1.68% (≥0.3) · knocked out 17% (≤15) · avg turbo +18.5%
+Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
+
+BUY today — RSI(14) crossed below 30 at the last close, above the 200-day:
+  CINF       price 172.62  RSI 29.5  market caution · day -0.5%, closed in the middle third of its range
+             5x → financing ≈ 138.10, est. knock-out risk over 5 days <1%
+             highest financing at 20% risk (typical for 20x) 165.55 · at 10% risk 162.23
+             sell at the first close with RSI 40+, at the latest 2026-12-23 · stake 1–1.5% of the portfolio
+  EG         price 384.55  RSI 29.7  market caution · day -0.6%, closed in the bottom third of its range
+             5x → financing ≈ 307.64, est. knock-out risk over 5 days <1%
+             highest financing at 20% risk (typical for 20x) 367.40 · at 10% risk 359.36
+             sell at the first close with RSI 40+, at the latest 2026-12-23 · stake 1–1.5% of the portfolio
+
+No signal, below the 200-day (10): PFE, SEB-A.ST, APD, ATO, CF, EQT, GIS, HRL, PFG, SCA-B.ST
+
+Watch — above the 200-day, RSI under 35: SWED-A.ST 30.1, ACGL 30.6, SHB-A.ST 31.0, WDAY 31.2, TRV 32.0, AVY 32.1, CB 32.3, UNP 32.4, AAPL 32.4, GILD 32.5, ALL 32.9, MAS 33.2, ERIE 33.2, DUK 33.3, HM-B.ST 33.6
+
+Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
