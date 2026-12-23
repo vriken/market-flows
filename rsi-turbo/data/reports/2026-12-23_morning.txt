@@ -1,0 +1,16 @@
+RSI<30 turbo scan — 2026-12-23 14:49 — Morning — yesterday's closes — 535 stocks checked
+Market: SPY -0.1% vs 200-day, VIX 17.1 (caution; the next session's signals use 5x)
+Open positions in your journal: 2 of 30
+Paper trading, every v2 signal: 32/40 settled · win 66% (≥50) · avg stock +1.74% (≥0.3) · knocked out 16% (≤15) · avg turbo +17.8%
+Signals you took: 1/40 settled · win 0% (≥50) · avg stock -2.65% (≥0.3) · knocked out 100% (≤15) · avg turbo -100.0%
+
+No buy signals.
+
+No signal, below the 200-day (1): DHI
+
+SELL before the close:
+  EG         signal 2026-12-16 · day 5
+
+Watch — above the 200-day, RSI under 35: MAS 34.2
+
+Skipped: FDXF (under 250 days of data), HONA (under 250 days of data), VYLR (under 250 days of data)
